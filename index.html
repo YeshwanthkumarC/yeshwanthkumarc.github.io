@@ -39,20 +39,20 @@ body {
 /* GOLD BACKGROUND EFFECT */
 
 body::before{
-content:"";
-position:fixed;
-inset:0;
-background:
-radial-gradient(circle at 20% 20%,rgba(255,215,0,.18),transparent 30%),
-radial-gradient(circle at 80% 40%,rgba(255,215,0,.12),transparent 35%),
-radial-gradient(circle at 50% 100%,rgba(212,175,55,.10),transparent 40%);
-animation:bgMove 12s ease-in-out infinite alternate;
-z-index:-1;
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,215,0,.18),transparent 30%),
+    radial-gradient(circle at 80% 40%,rgba(255,215,0,.12),transparent 35%),
+    radial-gradient(circle at 50% 100%,rgba(212,175,55,.10),transparent 40%);
+    animation:bgMove 12s ease-in-out infinite alternate;
+    z-index:-1;
 }
 
 @keyframes bgMove{
-0%{transform:translateY(0);}
-100%{transform:translateY(-30px);}
+    0%{transform:translateY(0);}
+    100%{transform:translateY(-30px);}
 }
 
 a {
@@ -123,8 +123,15 @@ nav {
     padding: 120px 0 80px;
 }
 
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
 .hero-content {
-    max-width: 850px;
+    max-width: 680px;
 }
 
 .eyebrow {
@@ -134,18 +141,20 @@ nav {
     margin-bottom: 25px;
 }
 
-.hero h1{
-font-size:clamp(45px,7vw,82px);
-color:#FFD700;
-animation:glow 2s infinite alternate;
+.hero h1 {
+    font-size: clamp(45px, 6vw, 76px);
+    color: #FFD700;
+    animation: glow 2s infinite alternate;
+    line-height: 1.15;
 }
 
-@keyframes glow{
-from{
-text-shadow:0 0 10px gold;
-}
-to{
-text-shadow:0 0 35px gold,0 0 70px gold;
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px gold;
+    }
+    to {
+        text-shadow: 0 0 35px gold, 0 0 70px gold;
+    }
 }
 
 .hero h2 {
@@ -156,29 +165,63 @@ text-shadow:0 0 35px gold,0 0 70px gold;
 }
 
 .hero p {
-    max-width: 650px;
+    max-width: 600px;
     color: var(--muted);
     font-size: 14px;
     line-height: 2;
     margin: 25px 0 35px;
 }
 
+/* ===== PROFILE PHOTO STYLING ===== */
+
+.profile-container {
+    flex-shrink: 0;
+    position: relative;
+}
+
+.profile-img {
+    width: 310px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--bright);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.4), inset 0 0 20px rgba(255, 215, 0, 0.3);
+    animation: floatPhoto 4s ease-in-out infinite;
+    transition: 0.4s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 55px rgba(255, 215, 0, 0.75);
+}
+
+@keyframes floatPhoto {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
 /* GOLD BUTTON */
 
-.gold-btn{
-padding:15px 38px;
-background:linear-gradient(135deg,#FFD700,#b8860b);
-color:#000;
-font-weight:700;
-border-radius:40px;
-transition:.4s;
-box-shadow:0 0 25px rgba(255,215,0,.45);
+.gold-btn {
+    display: inline-block;
+    padding: 15px 38px;
+    background: linear-gradient(135deg, #FFD700, #b8860b);
+    color: #000;
+    font-weight: 700;
+    border-radius: 40px;
+    transition: .4s;
+    box-shadow: 0 0 25px rgba(255,215,0,.45);
 }
 
-.gold-btn:hover{
-transform:translateY(-5px) scale(1.05);
-box-shadow:0 0 45px gold;
+.gold-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 0 45px gold;
 }
+
 /* ===== SECTIONS ===== */
 
 section {
@@ -223,9 +266,9 @@ section {
     transition: .35s;
 }
 
-.card:hover{
-transform:translateY(-12px) scale(1.02);
-box-shadow:0 0 40px rgba(255,215,0,.45);
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 0 40px rgba(255,215,0,.45);
 }
 
 .card h3 {
@@ -419,9 +462,24 @@ footer p {
     margin-top: 10px;
 }
 
-/* ===== MOBILE ===== */
+/* ===== MOBILE & TABLET ===== */
 
 @media(max-width: 900px) {
+    .hero-wrapper {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .hero p {
+        margin: 25px auto 35px;
+    }
+
+    .profile-img {
+        width: 240px;
+        height: 240px;
+    }
+
     .grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -436,7 +494,6 @@ footer p {
 }
 
 @media(max-width: 600px) {
-
     .nav-inner {
         flex-direction: column;
         padding: 10px 0;
@@ -456,14 +513,20 @@ footer p {
 
     .hero {
         min-height: 90vh;
+        padding-top: 140px;
     }
 
     .hero h1 {
-        font-size: 45px;
+        font-size: 42px;
     }
 
     .hero h2 {
         font-size: 16px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 200px;
     }
 
     section {
@@ -512,28 +575,37 @@ footer p {
 <section class="hero" id="home">
 <div class="container">
 
-    <div class="hero-content">
+    <div class="hero-wrapper">
 
-        <div class="eyebrow">
-            WELCOME TO MY PORTFOLIO
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                WELCOME TO MY PORTFOLIO
+            </div>
+
+            <h1>
+                Hello, I'm <br>
+                Yeshwanth <span>Kumar C.</span>
+            </h1>
+
+            <h2>Engineering Student | Information Science</h2>
+
+            <p>
+                Exploring technology, learning programming,
+                discovering artificial intelligence and
+                turning creative ideas into reality.
+            </p>
+
+            <a href="#about" class="gold-btn">
+                EXPLORE PORTFOLIO
+            </a>
+
         </div>
 
-        <h1>
-            Hello, I'm <br>
-            Yeshwanth <span>Kumar C.</span>
-        </h1>
-
-        <h2>Engineering Student | Information Science</h2>
-
-        <p>
-            Exploring technology, learning programming,
-            discovering artificial intelligence and
-            turning creative ideas into reality.
-        </p>
-
-        <a href="#about" class="gold-btn">
-            EXPLORE PORTFOLIO
-        </a>
+        <!-- PROFILE PHOTO -->
+        <div class="profile-container">
+            <img src="profile.jpg" alt="Yeshwanth Kumar C" class="profile-img">
+        </div>
 
     </div>
 
