@@ -7,355 +7,489 @@
 
 <title>Yeshwanth Kumar C | Portfolio</title>
 
-<meta name="description" content="Yeshwanth Kumar C - Information Science and Engineering Student Portfolio">
+<meta name="description" content="Yeshwanth Kumar C - Information Science and Engineering Portfolio">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
-/* =========================
-   GLOBAL SETTINGS
-========================= */
+/* GLOBAL */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
     scroll-behavior: smooth;
 }
 
+:root {
+    --bg: #090909;
+    --card: #111111;
+    --gold: #c49a35;
+    --light-gold: #e5c77b;
+    --white: #f1f1f1;
+    --muted: #999999;
+    --border: rgba(196,154,53,.25);
+}
+
 body {
-    background: #050505;
-    color: #ffffff;
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
     overflow-x: hidden;
 }
 
-/* GOLD BACKGROUND GLOW */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background:
-        radial-gradient(circle at 15% 20%, rgba(255,215,0,.12), transparent 28%),
-        radial-gradient(circle at 85% 35%, rgba(255,180,0,.09), transparent 30%),
-        radial-gradient(circle at 50% 90%, rgba(255,215,0,.07), transparent 35%);
-    z-index: -1;
-    pointer-events: none;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
+.container {
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVIGATION */
 
 nav {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    padding: 18px 8%;
+    z-index: 1000;
+    background: rgba(9,9,9,.94);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-content {
+    width: 84%;
+    max-width: 1200px;
+    margin: auto;
+    min-height: 75px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: rgba(0,0,0,.88);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    border-bottom: 1px solid rgba(255,215,0,.4);
-    z-index: 1000;
 }
 
 .logo {
+    font-family: 'Playfair Display', serif;
     font-size: 30px;
+    color: var(--gold);
     font-weight: 700;
-    color: #FFD700;
-    text-shadow: 0 0 15px gold;
+    letter-spacing: 2px;
 }
 
-nav ul {
+.nav-links {
     display: flex;
     list-style: none;
-    gap: 28px;
+    gap: 25px;
 }
 
-nav a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 14px;
+.nav-links a {
+    font-size: 13px;
+    color: #cccccc;
     transition: .3s;
 }
 
-nav a:hover {
-    color: #FFD700;
-    text-shadow: 0 0 10px gold;
+.nav-links a:hover {
+    color: var(--light-gold);
 }
 
-/* =========================
-   HOME SECTION
-========================= */
+/* HERO */
 
 .hero {
     min-height: 100vh;
     display: flex;
-    justify-content: center;
     align-items: center;
-    text-align: center;
-    padding: 120px 20px 50px;
+    padding: 120px 0 80px;
+    border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 7vw, 75px);
-    color: #FFD700;
-    text-shadow: 0 0 25px rgba(255,215,0,.8);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 78px);
+    line-height: 1.2;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
 }
 
 .hero h2 {
-    margin-top: 18px;
-    font-size: clamp(20px, 4vw, 30px);
-    color: #eeeeee;
-    font-weight: 500;
+    color: #bbbbbb;
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: 400;
+    margin-bottom: 25px;
 }
 
 .hero p {
-    max-width: 750px;
-    margin: 25px auto;
-    font-size: 17px;
-    line-height: 1.9;
-    color: #cccccc;
+    color: var(--muted);
+    max-width: 650px;
+    font-size: 15px;
+    margin-bottom: 35px;
 }
 
-/* GOLD BUTTON */
-
-.gold-btn {
+.primary-btn {
     display: inline-block;
-    padding: 14px 38px;
-    border-radius: 50px;
-    background: linear-gradient(45deg, #FFD700, #b8860b);
-    color: #000000;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 0 25px rgba(255,215,0,.45);
-    transition: .4s;
+    padding: 12px 28px;
+    border: 1px solid var(--gold);
+    color: var(--light-gold);
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .3s;
 }
 
-.gold-btn:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 0 40px gold;
+.primary-btn:hover {
+    background: var(--gold);
+    color: #080808;
 }
 
-/* =========================
-   GENERAL SECTIONS
-========================= */
+/* SECTIONS */
 
 section {
-    padding: 100px 10%;
-    scroll-margin-top: 75px;
+    padding: 100px 0;
+    scroll-margin-top: 65px;
 }
 
-.title {
+.section-label {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
     text-align: center;
-    font-size: clamp(32px, 5vw, 45px);
-    margin-bottom: 55px;
-    color: #FFD700;
-    text-shadow: 0 0 20px rgba(255,215,0,.7);
+    margin-bottom: 10px;
 }
 
-/* =========================
-   CARD GRID
-========================= */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 43px);
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 50px;
+}
 
-.cards {
+.section-intro {
+    max-width: 700px;
+    text-align: center;
+    margin: -25px auto 45px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CARDS */
+
+.grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
 }
-
-/* VISIBLE GOLD BORDERS */
 
 .card {
-    position: relative;
-    background: rgba(255,255,255,.045);
-
-    /* GOLD BORDER */
-    border: 1px solid rgba(255,215,0,.65);
-
-    border-radius: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
     padding: 30px;
-
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-
-    box-shadow:
-        0 0 15px rgba(255,215,0,.12),
-        inset 0 0 12px rgba(255,215,0,.025);
-
-    transition: .4s;
+    transition: .3s;
 }
 
-/* GOLD HOVER EFFECT */
-
 .card:hover {
-    transform: translateY(-10px);
-
-    border-color: #FFD700;
-
-    box-shadow:
-        0 0 15px rgba(255,215,0,.45),
-        0 0 35px rgba(255,215,0,.2);
+    border-color: var(--gold);
+    transform: translateY(-5px);
 }
 
 .card h3 {
-    color: #FFD700;
-    margin-bottom: 18px;
-    font-size: 20px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--light-gold);
+    margin-bottom: 14px;
 }
 
 .card p {
-    color: #cccccc;
+    color: var(--muted);
+    font-size: 13px;
     line-height: 1.9;
+}
+
+/* ABOUT */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: #aaaaaa;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* EDUCATION */
+
+.education-card {
+    max-width: 750px;
+    margin: auto;
+    border-left: 2px solid var(--gold);
+    padding: 25px 30px;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.education-card .tag {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+/* SKILLS */
+
+.skill-category {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
+}
+
+.skill-category h3 {
+    color: var(--light-gold);
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.skill-item {
+    padding: 12px 0;
+    color: #cccccc;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.skill-item:last-child {
+    border-bottom: none;
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    transition: .3s;
+}
+
+.project-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.project-number {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.project-tech {
+    margin-top: 20px;
+    color: var(--light-gold);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* HOBBIES */
+
+.hobby-card {
+    text-align: center;
+    padding: 28px;
+    background: var(--card);
+    border: 1px solid var(--border);
+}
+
+.hobby-card h3 {
+    color: var(--light-gold);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.hobby-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 35px;
+}
+
+.contact-item {
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item h3 {
+    color: var(--light-gold);
+    font-size: 15px;
     margin-bottom: 5px;
 }
 
-/* =========================
-   ACHIEVEMENTS
-========================= */
-
-.achievement-list {
-    margin-top: 15px;
-    padding-left: 20px;
-    line-height: 2.2;
-    color: #dddddd;
-}
-
-.achievement-list li {
-    padding-left: 5px;
-    transition: .3s;
-}
-
-.achievement-list li:hover {
-    color: #FFD700;
-    transform: translateX(5px);
-}
-
-/* =========================
-   SKILLS
-========================= */
-
-.skill {
-    margin: 25px 0;
-}
-
-.skill p {
-    margin-bottom: 10px;
-    font-weight: 600;
-    color: #eeeeee;
-}
-
-.bar {
-    width: 100%;
-    height: 12px;
-    background: #222222;
-    border-radius: 30px;
-    overflow: hidden;
-    border: 1px solid rgba(255,215,0,.15);
-}
-
-.fill {
-    height: 100%;
-    background: linear-gradient(90deg, #FFD700, #ffb300);
-    border-radius: 30px;
-    box-shadow: 0 0 12px rgba(255,215,0,.5);
-}
-
-/* =========================
-   CONTACT
-========================= */
-
-.card a {
-    color: #FFD700;
-    text-decoration: none;
-    transition: .3s;
+.contact-item p,
+.contact-item a {
+    color: var(--muted);
+    font-size: 13px;
     word-break: break-word;
 }
 
-.card a:hover {
-    color: #fff1a8;
-    text-shadow: 0 0 12px gold;
+.contact-item a:hover {
+    color: var(--gold);
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
-    background: #000000;
-    padding: 45px 20px;
+    padding: 35px 10%;
     text-align: center;
-    color: #bbbbbb;
-    margin-top: 60px;
-    border-top: 1px solid rgba(255,215,0,.5);
+    border-top: 1px solid var(--border);
+    background: #070707;
 }
 
-footer h2 {
-    color: #FFD700;
-    text-shadow: 0 0 15px gold;
+footer .footer-logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 24px;
+    margin-bottom: 10px;
 }
 
 footer p {
-    margin-top: 12px;
-    line-height: 1.8;
+    color: #777777;
+    font-size: 11px;
+    margin-top: 8px;
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
+/* RESPONSIVE */
 
-@media (max-width: 768px) {
-
-    nav {
-        flex-direction: column;
-        gap: 15px;
-        padding: 15px 5%;
+@media (max-width: 900px) {
+    .container,
+    .nav-content {
+        width: 90%;
     }
 
-    nav ul {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
         gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
     }
 
-    nav a {
-        font-size: 12px;
+    .nav-links a {
+        font-size: 11px;
     }
-
-    .hero {
-        min-height: 90vh;
-    }
-
-    .hero p {
-        font-size: 15px;
-    }
-
-    section {
-        padding: 80px 6%;
-    }
-
-    .card {
-        padding: 25px;
-    }
-
 }
 
-@media (max-width: 380px) {
+@media (max-width: 600px) {
 
-    nav ul {
+    .nav-content {
+        flex-direction: column;
+        padding: 12px 0;
         gap: 10px;
     }
 
-    nav a {
-        font-size: 11px;
+    .logo {
+        font-size: 25px;
     }
 
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 17px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 85vh;
+        padding-top: 150px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 75px 0;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .skill-category,
+    .project-card {
+        padding: 25px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+    .contact-card {
+        padding: 25px;
+    }
 }
 
 </style>
@@ -366,247 +500,366 @@ footer p {
 <!-- NAVIGATION -->
 
 <nav>
+    <div class="nav-content">
 
-    <div class="logo">YK.</div>
+        <a href="#home" class="logo">YK.</a>
 
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
+    </div>
 </nav>
 
 
 <!-- HOME -->
 
 <section class="hero" id="home">
+    <div class="container">
 
-    <div>
+        <div class="hero-content">
 
-        <h1>Yeshwanth Kumar C</h1>
+            <div class="eyebrow">
+                WELCOME TO MY PORTFOLIO
+            </div>
 
-        <h2>BE (ISE) Student</h2>
+            <h1>
+                Hello, I'm <span>Yeshwanth</span>
+            </h1>
 
-        <p>
-            Passionate about technology, programming, AI,
-            and building modern software. Welcome to my
-            luxury portfolio.
-        </p>
+            <h2>
+                Engineering Student | Information Science
+            </h2>
 
-        <a href="#about" class="gold-btn">
-            Explore Portfolio
-        </a>
+            <p>
+                Exploring technology, learning programming,
+                discovering artificial intelligence and
+                turning creative ideas into reality.
+            </p>
+
+            <a href="#about" class="primary-btn">
+                Explore More
+            </a>
+
+        </div>
 
     </div>
-
 </section>
 
 
 <!-- ABOUT -->
 
 <section id="about">
+    <div class="container">
 
-    <h2 class="title">About Me</h2>
+        <div class="section-label">A LITTLE INTRODUCTION</div>
 
-    <div class="cards">
+        <h2 class="section-title">About Me</h2>
 
-        <div class="card">
-
-            <h3>👋 Who Am I?</h3>
+        <div class="about-content">
 
             <p>
-                Hello! I'm <b>Yeshwanth Kumar C</b>, a First-Year
-                Information Science & Engineering student.
-                I enjoy creating modern websites, learning Python,
-                exploring AI, and building innovative projects.
-                My goal is to become a skilled Software Engineer.
+                I'm <b>Yeshwanth Kumar C</b>, a First-Year
+                Information Science and Engineering student.
+                I enjoy creating modern websites, learning
+                Python, exploring AI and building innovative
+                projects. My goal is to become a skilled
+                Software Engineer and continuously improve
+                my technical knowledge.
             </p>
 
         </div>
 
-
-        <div class="card">
-
-            <h3>🎓 Education</h3>
-
-            <p><b>Bachelor of Engineering (ISE)</b></p>
-            <p>VTU Affiliated College</p>
-            <p>Current: 1st Year</p>
-
-        </div>
+    </div>
+</section>
 
 
-        <div class="card">
+<!-- EDUCATION -->
 
-            <h3>🏆 Achievements</h3>
+<section id="education">
+    <div class="container">
 
-            <ul class="achievement-list">
-                <li>🥇 District Level Basketball Winner</li>
-                <li>💻 Learning Python Programming</li>
-                <li>🚀 Building Personal Portfolio</li>
-                <li>🤖 Exploring AI & ESP32 Projects</li>
-            </ul>
+        <div class="section-label">MY ACADEMIC JOURNEY</div>
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+
+            <div class="tag">CURRENTLY PURSUING</div>
+
+            <h3>Bachelor of Engineering</h3>
+
+            <p>Course: Information Science & Engineering</p>
+
+            <p>Year: First Year</p>
+
+            <p>University: VTU Affiliated College</p>
 
         </div>
 
     </div>
-
 </section>
 
 
 <!-- SKILLS -->
 
 <section id="skills">
+    <div class="container">
 
-    <h2 class="title">My Skills</h2>
+        <div class="section-label">WHAT I AM LEARNING</div>
 
-    <div class="cards">
+        <h2 class="section-title">Skills</h2>
 
-        <div class="card">
+        <div class="grid">
 
-            <h3>💻 Technical Skills</h3>
+            <div class="skill-category">
 
-            <div class="skill">
-                <p>Python</p>
-                <div class="bar">
-                    <div class="fill" style="width:80%"></div>
-                </div>
+                <h3>Programming</h3>
+
+                <div class="skill-item">Python</div>
+                <div class="skill-item">HTML & CSS</div>
+                <div class="skill-item">C Programming</div>
+
             </div>
 
-            <div class="skill">
-                <p>HTML & CSS</p>
-                <div class="bar">
-                    <div class="fill" style="width:75%"></div>
-                </div>
+            <div class="skill-category">
+
+                <h3>Technology</h3>
+
+                <div class="skill-item">Artificial Intelligence</div>
+                <div class="skill-item">Web Development</div>
+                <div class="skill-item">ESP32 & IoT</div>
+
             </div>
 
-            <div class="skill">
-                <p>Git & GitHub</p>
-                <div class="bar">
-                    <div class="fill" style="width:70%"></div>
-                </div>
+            <div class="skill-category">
+
+                <h3>Personal Skills</h3>
+
+                <div class="skill-item">Problem Solving</div>
+                <div class="skill-item">Creative Thinking</div>
+                <div class="skill-item">Continuous Learning</div>
+
             </div>
-
-            <div class="skill">
-                <p>DBMS</p>
-                <div class="bar">
-                    <div class="fill" style="width:65%"></div>
-                </div>
-            </div>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>🚀 Areas of Interest</h3>
-
-            <ul class="achievement-list">
-                <li>Artificial Intelligence</li>
-                <li>Software Development</li>
-                <li>Web Development</li>
-                <li>Embedded Systems</li>
-                <li>Problem Solving</li>
-            </ul>
 
         </div>
 
     </div>
-
 </section>
 
 
 <!-- PROJECTS -->
 
 <section id="projects">
+    <div class="container">
 
-    <h2 class="title">My Projects</h2>
+        <div class="section-label">THINGS I HAVE BUILT</div>
 
-    <div class="cards">
+        <h2 class="section-title">Projects</h2>
 
-        <div class="card">
+        <div class="grid">
 
-            <h3>🌐 Personal Portfolio</h3>
+            <div class="project-card">
 
-            <p>
-                A luxury Black & Gold portfolio website designed
-                using HTML and CSS, hosted on GitHub Pages.
-            </p>
+                <div class="project-number">PROJECT 01</div>
 
-        </div>
+                <h3>Personal Portfolio Website</h3>
 
+                <p>
+                    A personal portfolio website designed
+                    to showcase my education, skills and
+                    engineering journey.
+                </p>
 
-        <div class="card">
+                <div class="project-tech">
+                    HTML · CSS · GitHub Pages
+                </div>
 
-            <h3>📡 ESP32 Smart Projects</h3>
+            </div>
 
-            <p>
-                IoT projects using ESP32, including automation
-                and sensor-based systems.
-            </p>
+            <div class="project-card">
 
-        </div>
+                <div class="project-number">PROJECT 02</div>
 
+                <h3>ESP32 Smart Projects</h3>
 
-        <div class="card">
+                <p>
+                    Exploring IoT development through
+                    ESP32-based electronics and sensor
+                    monitoring projects.
+                </p>
 
-            <h3>🐍 Python Mini Projects</h3>
+                <div class="project-tech">
+                    ESP32 · IoT · Electronics
+                </div>
 
-            <p>
-                Python programming exercises and beginner
-                applications developed during my engineering studies.
-            </p>
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-number">PROJECT 03</div>
+
+                <h3>Python Mini Projects</h3>
+
+                <p>
+                    Beginner applications and programming
+                    exercises developed while learning
+                    Python.
+                </p>
+
+                <div class="project-tech">
+                    Python · Programming
+                </div>
+
+            </div>
 
         </div>
 
     </div>
+</section>
 
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+    <div class="container">
+
+        <div class="section-label">ACHIEVEMENTS</div>
+
+        <h2 class="section-title">Certificates</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Certificates & Achievements</h3>
+
+                <p>
+                    My certifications, academic achievements
+                    and participation records will be
+                    showcased here.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Sports Achievement</h3>
+
+                <p>
+                    District Level Basketball Winner.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- HOBBIES -->
+
+<section id="hobbies">
+    <div class="container">
+
+        <div class="section-label">BEYOND ENGINEERING</div>
+
+        <h2 class="section-title">Interests</h2>
+
+        <div class="grid">
+
+            <div class="hobby-card">
+
+                <h3>Technology</h3>
+
+                <p>
+                    Exploring new technologies and innovations.
+                </p>
+
+            </div>
+
+            <div class="hobby-card">
+
+                <h3>Learning</h3>
+
+                <p>
+                    Discovering new skills and improving knowledge.
+                </p>
+
+            </div>
+
+            <div class="hobby-card">
+
+                <h3>Sports</h3>
+
+                <p>
+                    Basketball and sports activities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
 </section>
 
 
 <!-- CONTACT -->
 
 <section id="contact">
+    <div class="container">
 
-    <h2 class="title">Get In Touch</h2>
+        <div class="section-label">LET'S CONNECT</div>
 
-    <div class="cards">
+        <h2 class="section-title">Contact</h2>
 
-        <div class="card">
+        <p class="section-intro">
+            Feel free to connect with me.
+        </p>
 
-            <h3>📧 Email</h3>
+        <div class="contact-card">
 
-            <p>
-                <a href="mailto:your-email@example.com">
-                    your-email@example.com
-                </a>
-            </p>
+            <div class="contact-item">
 
-            <br>
+                <h3>Email</h3>
 
-            <h3>💻 GitHub</h3>
+                <p>
+                    Replace with your email address
+                </p>
 
-            <p>
+            </div>
+
+            <div class="contact-item">
+
+                <h3>GitHub</h3>
+
                 <a href="https://github.com/yeshwanthkumarc"
                    target="_blank"
                    rel="noopener noreferrer">
-                    Visit My GitHub Profile ↗
+                    github.com/yeshwanthkumarc
                 </a>
-            </p>
 
-            <br>
+            </div>
 
-            <h3>📍 Location</h3>
+            <div class="contact-item">
 
-            <p>Bengaluru, Karnataka, India</p>
+                <h3>Location</h3>
+
+                <p>Bengaluru, Karnataka, India</p>
+
+            </div>
 
         </div>
 
     </div>
-
 </section>
 
 
@@ -614,16 +867,11 @@ footer p {
 
 <footer>
 
-    <h2>Thank You for Visiting</h2>
+    <div class="footer-logo">YK.</div>
 
-    <p>
-        Designed & Developed by
-        <b>Yeshwanth Kumar C</b>
-    </p>
+    <p>© 2026 YESHWANTH KUMAR C. ALL RIGHTS RESERVED.</p>
 
-    <p>
-        © 2026 All Rights Reserved
-    </p>
+    <p>Designed with simplicity and purpose.</p>
 
 </footer>
 
