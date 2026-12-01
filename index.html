@@ -208,3 +208,1058 @@ section {
 
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yeshwanth Kumar C | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: white;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%,rgba(255,215,0,.10),transparent 25%),
+        radial-gradient(circle at 80% 30%,rgba(255,180,0,.08),transparent 30%),
+        radial-gradient(circle at 50% 80%,rgba(255,215,0,.06),transparent 35%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,215,0,.2);
+    z-index: 999;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #FFD700;
+    text-shadow: 0 0 15px gold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: .4s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px,7vw,70px);
+    color: #FFD700;
+    text-shadow: 0 0 25px gold;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: 30px;
+    color: #ddd;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.gold-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    border-radius: 50px;
+    background: linear-gradient(45deg,#FFD700,#b8860b);
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 25px gold;
+    transition: .4s;
+}
+
+.gold-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 35px gold;
+}
+
+section {
+    padding: 100px 10%;
+    scroll-margin-top: 75px;
+}
+
+.title {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 50px;
+    color: #FFD700;
+    text-shadow: 0 0 20px gold;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,215,0,.25);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    transition: .4s;
+    box-shadow: 0 0 20px rgba(255,215,0,.15);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px rgba(255,215,0,.5);
+}
+
+.card h3 {
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.skill {
+    margin: 25px 0;
+}
+
+.skill p {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.bar {
+    width: 100%;
+    height: 12px;
+    background: #222;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: linear-gradient(90deg,#FFD700,#ffb300);
+    border-radius: 30px;
+}
+
+.contact-text {
+    text-align: center;
+    line-height: 2;
+    color: #ddd;
+}
+
+.contact-text a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+footer {
+    background: #000;
+    padding: 30px;
+    text-align: center;
+    color: #bbb;
+    margin-top: 60px;
+    border-top: 1px solid rgba(255,215,0,.2);
+}
+
+@media(max-width:768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .title {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">YK.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Yeshwanth Kumar C</h1>
+        <h2>BE (ISE) Student</h2>
+        <p>
+            Passionate about technology, programming, AI,
+            and building modern software. Welcome to my luxury portfolio.
+        </p>
+        <a href="#about" class="gold-btn">Explore Portfolio</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Who Am I?</h3>
+            <p>
+                I am Yeshwanth Kumar C, an engineering student
+                interested in programming, technology and innovation.
+                I enjoy learning new concepts and developing my skills.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">My Skills</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Programming</h3>
+
+            <div class="skill">
+                <p>C Programming</p>
+                <div class="bar"><div class="fill" style="width:70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>HTML & CSS</p>
+                <div class="bar"><div class="fill" style="width:75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <p>Problem Solving</p>
+                <div class="bar"><div class="fill" style="width:65%"></div></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Interests</h3>
+            <p>Artificial Intelligence</p>
+            <p>Software Development</p>
+            <p>Technology</p>
+            <p>Creative Projects</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Project 01</h3>
+            <p>Personal Portfolio Website</p>
+            <p>A responsive personal website built using HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 02</h3>
+            <p>Coming Soon</p>
+            <p>More engineering and programming projects will be added here.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact Me</h2>
+    <div class="contact-text">
+        <p>Thank you for visiting my portfolio.</p>
+        <p>Feel free to connect with me.</p>
+        <!-- Add your actual email and social links here -->
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Yeshwanth Kumar C | All Rights Reserved.</p>
+    <p>Designed with passion and precision.</p>
+</footer>
+
+</body>
+</html>
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>👋 Who Am I?</h3>
+            <p>
+                Hello! I'm <b>Yeshwanth Kumar C</b>, a First-Year
+                Information Science & Engineering student.
+                I enjoy creating modern websites, learning Python,
+                exploring AI, and building innovative projects.
+                My goal is to become a skilled Software Engineer.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Education</h3>
+            <p><b>Bachelor of Engineering (ISE)</b></p>
+            <p>VTU Affiliated College</p>
+            <p>Current: 1st Year</p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Achievements</h3>
+            <ul class="achievement-list">
+                <li>🥇 District Level Basketball Winner</li>
+                <li>💻 Learning Python Programming</li>
+                <li>🚀 Building Personal Portfolio</li>
+                <li>🤖 Exploring AI & ESP32 Projects</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>💻 Technical Skills</h3>
+
+            <div class="skill">
+                <p>Python</p>
+                <div class="bar">
+                    <div class="fill" style="width:80%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>HTML & CSS</p>
+                <div class="bar">
+                    <div class="fill" style="width:75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Git & GitHub</p>
+                <div class="bar">
+                    <div class="fill" style="width:70%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>DBMS</p>
+                <div class="bar">
+                    <div class="fill" style="width:65%"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🚀 Areas of Interest</h3>
+
+            <ul class="achievement-list">
+                <li>Artificial Intelligence</li>
+                <li>Software Development</li>
+                <li>Web Development</li>
+                <li>Embedded Systems</li>
+                <li>Problem Solving</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Yeshwanth Kumar C | Portfolio</title>
+
+<meta name="description" content="Yeshwanth Kumar C - Information Science and Engineering Student Portfolio">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND EFFECT */
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255,215,0,.10), transparent 25%),
+        radial-gradient(circle at 80% 30%, rgba(255,180,0,.08), transparent 30%),
+        radial-gradient(circle at 50% 80%, rgba(255,215,0,.06), transparent 35%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,215,0,.2);
+    z-index: 999;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    color: #FFD700;
+    text-shadow: 0 0 15px gold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 40px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    color: #FFD700;
+    text-shadow: 0 0 25px gold;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: clamp(20px, 4vw, 30px);
+    color: #ddd;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 25px auto;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #ccc;
+}
+
+/* GOLD BUTTON */
+
+.gold-btn {
+    display: inline-block;
+    padding: 15px 40px;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #FFD700, #b8860b);
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 25px rgba(255,215,0,.5);
+    transition: .4s;
+}
+
+.gold-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px gold;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 100px 10%;
+    scroll-margin-top: 75px;
+}
+
+.title {
+    text-align: center;
+    font-size: clamp(32px, 5vw, 45px);
+    margin-bottom: 50px;
+    color: #FFD700;
+    text-shadow: 0 0 20px gold;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,215,0,.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    transition: .4s;
+    box-shadow: 0 0 20px rgba(255,215,0,.15);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px rgba(255,215,0,.4);
+}
+
+.card h3 {
+    color: #FFD700;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 1.9;
+    margin-bottom: 5px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement-list {
+    margin-top: 15px;
+    padding-left: 20px;
+    line-height: 2.2;
+    color: #ddd;
+}
+
+.achievement-list li {
+    padding-left: 5px;
+    transition: .3s;
+}
+
+.achievement-list li:hover {
+    color: #FFD700;
+    transform: translateX(5px);
+}
+
+/* SKILLS */
+
+.skill {
+    margin: 25px 0;
+}
+
+.skill p {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #eee;
+}
+
+.bar {
+    width: 100%;
+    height: 12px;
+    background: #222;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: linear-gradient(90deg, #FFD700, #ffb300);
+    border-radius: 30px;
+    transition: width 1s ease;
+}
+
+/* CONTACT */
+
+.card a {
+    color: #FFD700;
+    text-decoration: none;
+    transition: .3s;
+    word-break: break-word;
+}
+
+.card a:hover {
+    color: #fff1a8;
+    text-shadow: 0 0 12px gold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #000;
+    padding: 40px 20px;
+    text-align: center;
+    color: #bbb;
+    margin-top: 60px;
+    border-top: 1px solid rgba(255,215,0,.2);
+}
+
+footer h2 {
+    color: #FFD700;
+    text-shadow: 0 0 15px gold;
+}
+
+footer p {
+    margin-top: 12px;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">YK.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div>
+
+        <h1>Yeshwanth Kumar C</h1>
+
+        <h2>BE (ISE) Student</h2>
+
+        <p>
+            Passionate about technology, programming, AI,
+            and building modern software. Welcome to my
+            luxury portfolio.
+        </p>
+
+        <a href="#about" class="gold-btn">
+            Explore Portfolio
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>👋 Who Am I?</h3>
+
+            <p>
+                Hello! I'm <b>Yeshwanth Kumar C</b>, a First-Year
+                Information Science & Engineering student.
+                I enjoy creating modern websites, learning Python,
+                exploring AI, and building innovative projects.
+                My goal is to become a skilled Software Engineer.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🎓 Education</h3>
+
+            <p><b>Bachelor of Engineering (ISE)</b></p>
+            <p>VTU Affiliated College</p>
+            <p>Current: 1st Year</p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🏆 Achievements</h3>
+
+            <ul class="achievement-list">
+
+                <li>🥇 District Level Basketball Winner</li>
+                <li>💻 Learning Python Programming</li>
+                <li>🚀 Building Personal Portfolio</li>
+                <li>🤖 Exploring AI & ESP32 Projects</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>💻 Technical Skills</h3>
+
+            <div class="skill">
+
+                <p>Python</p>
+
+                <div class="bar">
+                    <div class="fill" style="width:80%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <p>HTML & CSS</p>
+
+                <div class="bar">
+                    <div class="fill" style="width:75%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <p>Git & GitHub</p>
+
+                <div class="bar">
+                    <div class="fill" style="width:70%"></div>
+                </div>
+
+            </div>
+
+
+            <div class="skill">
+
+                <p>DBMS</p>
+
+                <div class="bar">
+                    <div class="fill" style="width:65%"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🚀 Areas of Interest</h3>
+
+            <ul class="achievement-list">
+
+                <li>Artificial Intelligence</li>
+                <li>Software Development</li>
+                <li>Web Development</li>
+                <li>Embedded Systems</li>
+                <li>Problem Solving</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="title">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>🌐 Personal Portfolio</h3>
+
+            <p>
+                A luxury Black & Gold portfolio website designed
+                using HTML and CSS, hosted on GitHub Pages.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>📡 ESP32 Smart Projects</h3>
+
+            <p>
+                IoT projects using ESP32, including automation
+                and sensor-based systems.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>🐍 Python Mini Projects</h3>
+
+            <p>
+                Python programming exercises and beginner
+                applications developed during my engineering studies.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2 class="title">Get In Touch</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>📧 Email</h3>
+
+            <p>
+                <a href="mailto:your-email@example.com">
+                    your-email@example.com
+                </a>
+            </p>
+
+            <br>
+
+            <h3>💻 GitHub</h3>
+
+            <p>
+                <a href="https://github.com/yeshwanthkumarc"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub Profile ↗
+                </a>
+            </p>
+
+            <br>
+
+            <h3>📍 Location</h3>
+
+            <p>Bengaluru, Karnataka, India</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Thank You for Visiting</h2>
+
+    <p>
+        Designed & Developed by
+        <b>Yeshwanth Kumar C</b>
+    </p>
+
+    <p>
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>
