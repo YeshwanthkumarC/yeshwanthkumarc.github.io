@@ -38,16 +38,21 @@ body {
 
 /* GOLD BACKGROUND EFFECT */
 
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    background:
-      radial-gradient(ellipse at 15% 15%, rgba(212,175,55,.18), transparent 40%),
-      radial-gradient(ellipse at 85% 45%, rgba(255,215,0,.12), transparent 40%),
-      radial-gradient(ellipse at 50% 100%, rgba(212,175,55,.10), transparent 40%);
-    pointer-events: none;
+body::before{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(255,215,0,.18),transparent 30%),
+radial-gradient(circle at 80% 40%,rgba(255,215,0,.12),transparent 35%),
+radial-gradient(circle at 50% 100%,rgba(212,175,55,.10),transparent 40%);
+animation:bgMove 12s ease-in-out infinite alternate;
+z-index:-1;
+}
+
+@keyframes bgMove{
+0%{transform:translateY(0);}
+100%{transform:translateY(-30px);}
 }
 
 a {
@@ -129,11 +134,18 @@ nav {
     margin-bottom: 25px;
 }
 
-.hero h1 {
-    font-size: clamp(45px, 7vw, 82px);
-    line-height: 1.2;
-    color: var(--bright);
-    text-shadow: 0 0 25px rgba(255,215,0,.35);
+.hero h1{
+font-size:clamp(45px,7vw,82px);
+color:#FFD700;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px gold;
+}
+to{
+text-shadow:0 0 35px gold,0 0 70px gold;
 }
 
 .hero h2 {
@@ -153,24 +165,20 @@ nav {
 
 /* GOLD BUTTON */
 
-.gold-btn {
-    display: inline-block;
-    padding: 13px 32px;
-    color: #080808;
-    background: linear-gradient(135deg, #fff1a8, #ffd700, #b8860b);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    border-radius: 4px;
-    box-shadow: 0 0 20px rgba(255,215,0,.25);
-    transition: .3s;
+.gold-btn{
+padding:15px 38px;
+background:linear-gradient(135deg,#FFD700,#b8860b);
+color:#000;
+font-weight:700;
+border-radius:40px;
+transition:.4s;
+box-shadow:0 0 25px rgba(255,215,0,.45);
 }
 
-.gold-btn:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 35px rgba(255,215,0,.6);
+.gold-btn:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 0 45px gold;
 }
-
 /* ===== SECTIONS ===== */
 
 section {
@@ -215,10 +223,9 @@ section {
     transition: .35s;
 }
 
-.card:hover {
-    transform: translateY(-8px);
-    border-color: var(--bright);
-    box-shadow: 0 0 30px rgba(255,215,0,.3);
+.card:hover{
+transform:translateY(-12px) scale(1.02);
+box-shadow:0 0 40px rgba(255,215,0,.45);
 }
 
 .card h3 {
